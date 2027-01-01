@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.6 (pre-release)
+
+**Changed**
+
+- Both helicopters were too fast. Top speed in level flight without weapons: Mi-8MT about 360 km/h (was about 420), Mi-24 about 380 km/h (was about 430). With weapons about 325 and 365 km/h.
+- The Mi-24 climbs a little slower. Rolling and turning stay as they were.
+- The encyclopedia shows the right top speeds.
+
 ## 0.2.5 (pre-release)
 
 **New**
