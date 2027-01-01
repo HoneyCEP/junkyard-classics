@@ -52,7 +52,7 @@ public class HipJam : MonoBehaviour
     void Benches(bool room) { if (down == null || up == null) return; if (down.enabled == room) down.enabled = !room; if (up.enabled != room) up.enabled = room; }
     void OnDestroy()
     {
-        foreach (var p in pods ?? new JammingPod[0]) kits.Remove(p); foreach (var g in moved) if (g != null) Destroy(g); if (!FindObjectsByType<HipJam>(FindObjectsInactive.Include, FindObjectsSortMode.None).Any(k => k != this && k.a == a)) { foreach (var r in racks) if (r != null) r.enabled = true; var cab = a != null && a.weaponManager != null ? a.weaponManager.hardpointSets.FirstOrDefault(q => q.name == "Cabin") : null; var load = cab?.mount.WeaponMount; if (load == null || Squads(load.jsonKey)) Benches(false); } // a kit loaded anew comes before the old one is gone
+        foreach (var p in pods ?? new JammingPod[0]) kits.Remove(p); foreach (var g in moved) if (g != null) Destroy(g); if (!FindObjectsByType<HipJam>(FindObjectsInactive.Include, FindObjectsSortMode.None).Any(k => k != this && k.a == a)) { foreach (var r in racks) if (r != null) r.enabled = true; HipRack.Both(a); var cab = a != null && a.weaponManager != null ? a.weaponManager.hardpointSets.FirstOrDefault(q => q.name == "Cabin") : null; var load = cab?.mount.WeaponMount; if (load == null || Squads(load.jsonKey)) Benches(false); } // a kit loaded anew comes before the old one is gone
         if (power != null) { power.ModifyChargeRate(-Generator); power.ModifyCapacitance(-Store); }
     }
 

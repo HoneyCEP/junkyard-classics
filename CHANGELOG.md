@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.5 (pre-release)
+
+**New**
+
+- Mi-8MT: **door guns**. A 12.7 mm NSV heavy machine gun with its gunner in the left door, and another one at the right front window, each with its own place in the loadout. The door opens and the window comes out only when you take the gun.
+- Mi-24: the NSV door guns have a new, more detailed model.
+- Mi-8MT: a side without weapons now flies without its whole weapon rack.
+- Pods that are painted with the helicopter now match the chosen paint. Rocket pods stay dark, as in the base game.
+
+**Fixed**
+
+- The tail light hung in the air beside the tail. It now sits on its lamp.
+- The spinning tail rotor showed the wrong number of blades and a gap around the hub.
+- Dark blocks at the roots of the spinning main blades.
+
+Saved loadouts stay valid: the two new places are at the end of the list.
+
 ## 0.2.2 (pre-release)
 
 First public version.

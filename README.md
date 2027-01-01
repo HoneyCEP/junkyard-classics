@@ -23,10 +23,13 @@ Two old workhorses for **Nuclear Option**, pulled from the scrapyard and given n
 - Rank 1, price 18M
 - The cabin takes 16 soldiers, vehicles and supplies through Manage Cargo, or a field rearm kit
 - Rear doors that open, or stay at home to save weight
-- Six pylons for rockets, bombs and simple missiles
+- **Door guns**: a 12.7 mm NSV heavy machine gun with its gunner in the left door, and another one at the right front window. Pick one, both or none (600 rounds each)
+- Six pylons for rockets, bombs and simple missiles. A side without weapons flies without its rack
 - **Jammer kit**: two large panels on the sides and an operator's room in the cabin, with a bigger battery. It jams radars to the left and right, up to 25 km away, and takes the place of all weapons and cargo
 
 ![Mi-8MT](media/mi8.jpg)
+
+![Mi-8MT door guns](media/mi8_guns.jpg)
 
 ![Jammer kit and operator's room](media/jammer.jpg)
 
