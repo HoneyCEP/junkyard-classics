@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.9 (pre-release)
+
+**Changed**
+
+- Mi-8MT: 12.7 mm hits now hurt. The engines and the cockpit shrugged them off before.
+- Mi-8MT: tougher against 20 mm. A few hits in the middle of the hull no longer blow the whole helicopter apart. A hard crash still does.
+- Mi-24: when a tail wing is shot off, its antenna wire goes with it instead of hanging in the air.
+
 ## 0.2.6 (pre-release)
 
 **Changed**

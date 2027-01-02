@@ -18,7 +18,7 @@ public static class HipWreck
 }
 public class HipTorn : MonoBehaviour
 {
-    const float Hit = 9f, Lost = -80f; // a stop of 9 m/s within a tenth of a second
+    const float Hit = 9f, Lost = -300f; // a stop of 9 m/s within a tenth of a second. Lost was -80: four or five 20 mm hits in the middle burst the whole craft (players, 2 Jan 2027)
     internal static readonly System.Reflection.FieldInfo fHp = AccessTools.Field(typeof(UnitPart), "hitPoints"), fMat = AccessTools.Field(typeof(UnitPart), "damageMaterial"); static readonly int HP = Shader.PropertyToID("_HitPoints");
     static readonly string[] Off = { "c1_L", "c1_R", "c1_T", "c2_L", "c2_R", "c4_L", "c4_R", "weaponbay_L", "weaponbay_R", "engine_L", "engine_R", "cockpit_R" };
     class Piece { public Transform t; public UnitPart part; public string name; public float kg, still; public Vector3 c; public Rigidbody rb; public bool wet; }

@@ -13,7 +13,7 @@ using System; using System.Collections.Generic; using System.Reflection; using B
 [BepInPlugin("hip.and.hind.rules", "Hip and Hind Rules", HipRules.Ver)]
 public class HipRules : BaseUnityPlugin
 {
-    internal const string Ver = "0.5.22"; const float Up = 1.2f, Down = .7f; // metres above the ground
+    internal const string Ver = "0.5.24"; const float Up = 1.2f, Down = .7f; // metres above the ground
     static BepInEx.Logging.ManualLogSource Log; static Aircraft mine;
     static FieldInfo F(Type t, string n) { var f = AccessTools.Field(t, n); if (f == null) Log.LogWarning("the game has changed: " + t.Name + "." + n); return f; }
     static FieldInfo legCraft, fold, lampCraft, lamp, brake, text, inputs, panelCraft, panelImg, panelTxt;
@@ -44,6 +44,7 @@ public class HipRules : BaseUnityPlugin
         try { HindBlast.On(h, Logger); } catch (Exception e) { Log.LogWarning("explosions: " + e.Message); }
         try { HindNose.On(h, Logger); } catch (Exception e) { Log.LogWarning("nose of the Mi-24: " + e.Message); }
         try { HipRack.On(h, Logger); } catch (Exception e) { Log.LogWarning("weapon racks: " + e.Message); }
+        try { HipWire.On(h, Logger); } catch (Exception e) { Log.LogWarning("wire aerials: " + e.Message); }
         try { HipJam.On(h, Logger); } catch (Exception e) { Log.LogWarning("side jammer: " + e.Message); }
         // all or nothing: a dead key without the automatic switch would lock the weapons for good
         var lever = AccessTools.Method(typeof(Aircraft), "SetGear", new[] { typeof(bool) }); var change = AccessTools.Method(typeof(Aircraft), "GearStateChanged"); var step = AccessTools.Method(typeof(Aircraft), "FixedUpdate"); var legs = AccessTools.Method(typeof(LandingGear), "LandingGear_OnSetGear");
